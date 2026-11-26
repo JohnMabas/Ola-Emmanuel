@@ -11,6 +11,7 @@ The slider expects exactly these filenames:
   sample-5.jpg
   sample-6.jpg
   sample-7.jpg
+  sample-8.jpg
 
 You can rename your images to match, or use any name —
 just update the list in: src/data/workSamples.ts

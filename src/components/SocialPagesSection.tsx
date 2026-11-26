@@ -72,9 +72,6 @@ export default function SocialPagesSection() {
           <span className="text-xs font-bold tracking-[0.2em] text-muted-foreground uppercase">
             Social Pages
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold text-foreground tracking-tight text-right md:max-w-xl">
-            Pages I&apos;m managing
-          </h2>
         </div>
 
         {/* 4-card grid */}

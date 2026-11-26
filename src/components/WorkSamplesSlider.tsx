@@ -15,9 +15,6 @@ export default function WorkSamplesSlider() {
           <span className="text-xs font-bold tracking-[0.2em] text-muted-foreground uppercase">
             Sample of my work
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold text-foreground tracking-tight text-right md:max-w-xl">
-            A look at what I&apos;ve built
-          </h2>
         </div>
       </div>
 

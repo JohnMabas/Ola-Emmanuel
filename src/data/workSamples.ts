@@ -10,4 +10,5 @@ export const workSamples = [
   { src: "/images/work-samples/sample-5.jpg", alt: "Work sample 5" },
   { src: "/images/work-samples/sample-6.jpg", alt: "Work sample 6" },
   { src: "/images/work-samples/sample-7.jpg", alt: "Work sample 7" },
+  { src: "/images/work-samples/sample-8.jpg", alt: "Work sample 8" }
 ];
