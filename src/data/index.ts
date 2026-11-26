@@ -53,7 +53,7 @@ export const projects: Project[] = [
       "Content management",
       "SEO & performance tuning",
     ],
-    image: "https://loadnaija.com.ng/wp-content/uploads/2025/09/cropped-loadnaijang-logo.png",
+    image: "https://loadnaija.com.ng/wp-content/uploads/2026/01/cropped-Screenshot_20260130-085049-removebg-preview.png",
     liveUrl: "https://loadnaija.com",
   },
   {
