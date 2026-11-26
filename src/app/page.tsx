@@ -2,6 +2,8 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ProjectsSection from "@/components/ProjectsSection";
+import WorkSamplesSlider from "@/components/WorkSamplesSlider";
+import SocialPagesSection from "@/components/SocialPagesSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import AchievementsSection from "@/components/AchievementsSection";
 import ProcessSection from "@/components/ProcessSection";
@@ -19,6 +21,8 @@ export default function HomePage() {
         <HeroSection />
         <AboutSection />
         <ProjectsSection />
+        <WorkSamplesSlider />
+        <SocialPagesSection />
         <ExperienceSection />
         <AchievementsSection />
         <ProcessSection />
