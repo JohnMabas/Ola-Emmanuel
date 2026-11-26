@@ -21,6 +21,42 @@ I am passionate about continuous learning and using technology to create useful 
 
 export const projects: Project[] = [
   {
+    id: "loadnaija-com-ng",
+    title: "Loadnaija (.com.ng)",
+    category: "Web App",
+    technologies: ["WordPress", "SEO", "PHP", "MySQL"],
+    description:
+      "A high-traffic Nigerian news and information platform covering general news, jobs, crypto, education, mobile phones and finance. Managed content, SEO and site performance.",
+    features: [
+      "Multi-category news publishing",
+      "Job listings",
+      "Crypto & finance updates",
+      "School & education news",
+      "SEO optimization",
+      "Mobile-responsive design",
+    ],
+    image: "https://loadnaija.com.ng/wp-content/uploads/2025/09/cropped-loadnaijang-logo.png",
+    liveUrl: "https://loadnaija.com.ng",
+  },
+  {
+    id: "loadnaija-com",
+    title: "Loadnaija (.com)",
+    category: "Web App",
+    technologies: ["WordPress", "SEO", "PHP", "MySQL"],
+    description:
+      "The international domain of Loadnaija — a Nigerian digital media platform delivering news, job listings, crypto updates and educational resources to a wide audience.",
+    features: [
+      "News aggregation",
+      "Job board",
+      "Cryptocurrency coverage",
+      "Education & NYSC updates",
+      "Content management",
+      "SEO & performance tuning",
+    ],
+    image: "https://loadnaija.com.ng/wp-content/uploads/2025/09/cropped-loadnaijang-logo.png",
+    liveUrl: "https://loadnaija.com",
+  },
+  {
     id: "motorcycle-booking",
     title: "Motorcycle Booking System",
     category: "Web App",

@@ -6,6 +6,7 @@ export interface Project {
   description: string;
   features: string[];
   image?: string;
+  liveUrl?: string;
 }
 
 export interface Experience {
